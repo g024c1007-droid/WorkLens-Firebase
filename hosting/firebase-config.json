@@ -1,0 +1,8 @@
+{
+  "emulator": true,
+  "firebase": {
+    "apiKey": "demo-key",
+    "projectId": "demo-worklens",
+    "authDomain": "demo-worklens.firebaseapp.com"
+  }
+}

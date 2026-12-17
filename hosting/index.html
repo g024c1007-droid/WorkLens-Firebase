@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ベンチャーマッチ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>ベンチャーマッチ</h1>
+    <nav>
+      <a href="index.html">企業を探す</a>
+      <a href="conditions.html">希望条件を設定する</a>
+      <a href="compare.html">企業を比較する</a>
+      <a href="#how-to">サービスについて</a>
+      <a href="auth.html">アカウント</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>自分に合った企業を見つけよう。</h2>
+      <p>企業の情報を比較して、納得できる就職活動を。</p>
+    </section>
+
+    <section class="search-section">
+      <h2>企業を探す</h2>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="企業名・職種・勤務地で検索"
+      >
+      <button id="searchButton">検索</button>
+    </section>
+
+    <section class="company-section">
+      <h2>企業一覧</h2>
+      <div id="companyList" class="company-list">
+        <p>企業情報を読み込んでいます。</p>
+      </div>
+    </section>
+
+    <section id="how-to" class="info-section">
+      <h2>このサービスについて</h2>
+      <p>
+        給与、勤務地、研修内容などの情報を確認し、
+        自分の希望条件と企業の条件を比較できるサービスです。
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 就活サポート</p>
+  </footer>
+
+  <script type="module" src="boot-index.js"></script>
+</body>
+</html>

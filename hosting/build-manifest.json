@@ -1,0 +1,15 @@
+{
+  "mode": "emulator",
+  "originalSha256": {
+    "index.html": "2e948606be06b87d4b757df58ea7b34050dc0806b0ab2c1cc08d53b8f151338d",
+    "detail.html": "11355b3d9b595e5c8f78a3dc898c1abe081a4bec658a4570addcd9a2ffb8966b",
+    "compare.html": "e50da4efe7898375d27dc84896d94e635aec97f47881d4e8d51c9ab526b15b5d",
+    "conditions.html": "ed1f6482a9d5cb27916ac80c021790fafb81688bd667dd52b2ac2e3f13defa36",
+    "script.js": "9e2f420f7fa3e494009c7f2ca17e42fddbf7c219170cdc7120a7931b0fa5b5a2",
+    "detail.js": "372a8cc0472b3d8e7871b781504d77dda4aab8ad26184dc2997f81bc640ed635",
+    "compare.js": "e43abf35065b3d396305c03272f4ab80dc6711c5507e4d2c84c5fa0dae8bc8fd",
+    "conditions.js": "28e069b39902a1c498581d94cc2c8d079b0b0fb9ab85f7a091c20906063f2cfc",
+    "data.js": "74fe0fbc3799c82fedc0a3ff88369421cf79b6a79f57f5803610b423654e4eae",
+    "style.css": "7bb3980947dc4fe17077bebbe442c64a4b29369ba00df0285cc8d9e19eb5ffdd"
+  }
+}

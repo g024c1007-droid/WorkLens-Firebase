@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>希望条件の設定 | 就活サポート</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="boot-conditions.js"></script>
+</head>
+<body>
+  <header>
+    <h1>就活サポート</h1>
+    <nav>
+      <a href="index.html">企業一覧へ戻る</a>
+      <a href="auth.html">アカウント</a>
+    </nav>
+  </header>
+
+  <main class="conditions-container">
+    <h2>希望条件の設定</h2>
+    <p>
+      自分が重視する条件を選択してください。
+      設定した条件は、企業を比較するときに使用します。
+    </p>
+
+    <form id="conditionsForm">
+      <section class="condition-section">
+        <h3>基本条件</h3>
+
+        <div class="condition-item">
+          <label for="salary">給与</label>
+          <select id="salary" name="salary">
+            <option value="required">必須</option>
+            <option value="preferred" selected>希望</option>
+            <option value="any">指定なし</option>
+          </select>
+          <input
+            id="salaryValue"
+            name="salaryValue"
+            type="number"
+            min="0"
+            step="1"
+            value="250000"
+            placeholder="希望月給（円）"
+          >
+        </div>
+
+        <div class="condition-item">
+          <label for="holidays">休日</label>
+          <select id="holidays" name="holidays">
+            <option value="required">必須</option>
+            <option value="preferred" selected>希望</option>
+            <option value="any">指定なし</option>
+          </select>
+          <select id="holidaysValue" name="holidaysValue">
+            <option value="土日祝" selected>土日祝休み</option>
+            <option value="週休2日">週休2日</option>
+            <option value="シフト制">シフト制</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="condition-section">
+        <h3>勤務地・働き方</h3>
+
+        <div class="condition-item">
+          <label for="location">勤務地</label>
+          <select id="location" name="location">
+            <option value="required">必須</option>
+            <option value="preferred" selected>希望</option>
+            <option value="any">指定なし</option>
+          </select>
+          <select id="locationValue" name="locationValue">
+            <option value="東京都" selected>東京都</option>
+            <option value="神奈川県">神奈川県</option>
+            <option value="埼玉県">埼玉県</option>
+            <option value="千葉県">千葉県</option>
+          </select>
+        </div>
+
+        <div class="condition-item">
+          <label for="workingHours">勤務時間</label>
+          <select id="workingHours" name="workingHours">
+            <option value="required">必須</option>
+            <option value="preferred" selected>希望</option>
+            <option value="any">指定なし</option>
+          </select>
+          <select id="workingHoursValue" name="workingHoursValue">
+            <option value="9:00〜18:00" selected>9:00〜18:00</option>
+            <option value="9:30〜18:30">9:30〜18:30</option>
+            <option value="flexible">フレックスタイム制</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="condition-section">
+        <h3>教育・サポート</h3>
+
+        <div class="condition-item">
+          <label for="training">研修期間</label>
+          <select id="training" name="training">
+            <option value="required">必須</option>
+            <option value="preferred" selected>希望</option>
+            <option value="any">指定なし</option>
+          </select>
+          <select id="trainingValue" name="trainingValue">
+            <option value="1">1か月以上</option>
+            <option value="2">2か月以上</option>
+            <option value="3" selected>3か月以上</option>
+            <option value="4">4か月以上</option>
+          </select>
+        </div>
+
+        <div class="condition-item">
+          <label for="support">質問・相談できる環境</label>
+          <select id="support" name="support">
+            <option value="required" selected>必須</option>
+            <option value="preferred">希望</option>
+            <option value="any">指定なし</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="conditions-actions">
+        <button type="submit">希望条件を保存</button>
+        <button type="reset">初期状態に戻す</button>
+      </div>
+      <a href="compare.html">設定した条件で企業を比較する</a>
+      <p id="saveMessage" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+</body>
+</html>

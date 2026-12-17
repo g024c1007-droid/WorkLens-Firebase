@@ -1,0 +1,6 @@
+public/
+*-debug.log
+test-results/
+playwright-report/
+node_modules/
+.firebase/

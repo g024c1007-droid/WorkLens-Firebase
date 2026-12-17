@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>企業比較 | 就活サポート</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="boot-compare.js"></script>
+</head>
+<body>
+  <header>
+    <h1>就活サポート</h1>
+    <nav>
+      <a href="index.html">企業一覧</a>
+      <a href="conditions.html">希望条件の設定</a>
+      <a href="auth.html">アカウント</a>
+    </nav>
+  </header>
+
+  <main class="compare-container">
+    <h2>企業比較</h2>
+    <p>
+      保存した希望条件をもとに、企業の情報を比較できます。
+      比較したい企業を1〜3社選択してください。
+    </p>
+
+    <section class="compare-section">
+      <h3>比較する企業を選択</h3>
+      <p id="selectionMessage" role="status">
+        企業を選択してください。
+      </p>
+
+      <div id="companyChoices"></div>
+
+      <button id="compareButton" type="button">
+        選択した企業を比較する
+      </button>
+    </section>
+
+    <section class="compare-section">
+      <h3>比較結果</h3>
+      <p id="resultMessage" role="status">
+        企業を選択して「選択した企業を比較する」を押してください。
+      </p>
+      <div id="comparisonResult"></div>
+    </section>
+
+    <p class="compare-note">
+      ※現在は開発用のサンプルデータを使用しています。
+      比較結果は企業の良し悪しや採用の可能性を示すものではありません。
+    </p>
+
+    <a href="index.html">企業一覧に戻る</a>
+  </main>
+</body>
+</html>
